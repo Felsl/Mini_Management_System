@@ -1,8 +1,8 @@
-# =============================================================
+=============================================================
 
-Mini Management System - Fullstack Setup Guide
+# Mini Management System - Fullstack Setup Guide
 
-# =============================================================
+=============================================================
 
 Ứng dụng quản lý người dùng, voucher và lịch sử sử dụng voucher.
 Công nghệ sử dụng
