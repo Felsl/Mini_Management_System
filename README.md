@@ -1,8 +1,9 @@
-========================================================================================
+# =============================================================
 
 Mini Management System - Fullstack Setup Guide
 
-========================================================================================
+# =============================================================
+
 Ứng dụng quản lý người dùng, voucher và lịch sử sử dụng voucher.
 Công nghệ sử dụng
 
@@ -11,9 +12,8 @@ Công nghệ sử dụng
 - Database: MySQL.
   IDE khuyên dùng: IntelliJ IDEA (cho Backend), VS Code (cho Frontend).
 
-========================================================================================
+# PHẦN 1: CẤU HÌNH DATABASE (MySQL)
 
-PHẦN 1: CẤU HÌNH DATABASE (MySQL)
 Trước khi chạy Backend và Frontend, bạn cần chuẩn bị cơ sở dữ liệu.
 
 1. Tạo Database
@@ -21,9 +21,7 @@ Trước khi chạy Backend và Frontend, bạn cần chuẩn bị cơ sở dữ
 
 2. Import file mini_management_system.sql vào database mini_management_system
 
-========================================================================================
-
-PHẦN 2: CHẠY BACKEND (Spring Boot với IntelliJ IDEA)
+# PHẦN 2: CHẠY BACKEND (Spring Boot với IntelliJ IDEA)
 
 1. Mở dự án trong IntelliJ IDEA
    - Mở IntelliJ IDEA.Chọn Open (hoặc File > Open).
@@ -54,9 +52,7 @@ PHẦN 2: CHẠY BACKEND (Spring Boot với IntelliJ IDEA)
    Quan sát tab Run ở phía dưới màn hình.
    Nếu thấy dòng chữ Started MiniManagementApplication in ... seconds và không có lỗi đỏ, tức là Backend đã chạy thành công tại địa chỉ http://localhost:8080.
 
-========================================================================================
-
-PHẦN 3: CÀI ĐẶT & CHẠY FRONTEND (React)
+# PHẦN 3: CÀI ĐẶT & CHẠY FRONTEND (React)
 
 1. Cài đặt dependenciesMở Terminal tại thư mục của project frontend:Bash
    cd fe\Mini_Management_System
